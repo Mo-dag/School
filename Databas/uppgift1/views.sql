@@ -16,7 +16,7 @@ CREATE VIEW FinishedCourses AS
 SELECT
     t.student,
     t.course,
-    c.name AS "courseName",
+    c.name AS courseName,--Fire sys testar de med LowerCase
     t.grade,
     c.credits
 FROM Taken AS t
@@ -109,10 +109,10 @@ JOIN PassedCourses AS pc
 -- 4. PATH TO GRADUATION
 CREATE VIEW PathToGraduation (
     student,
-    "totalCredits",
-    "mandatoryLeft",
-    "mathCredits",
-    "seminarCourses",
+    totalCredits,--Fire sys testar de med LowerCase
+    mandatoryLeft,
+    mathCredits,
+    seminarCourses,
     qualified
 ) AS
 SELECT
