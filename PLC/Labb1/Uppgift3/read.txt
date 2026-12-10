@@ -1,0 +1,3 @@
+Alla lösnignar fungerar. 
+Det senaste lösningen har inte ST.
+Hela lösning byggd runt FB/SFC.
